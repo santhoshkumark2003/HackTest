@@ -1,0 +1,12 @@
+{
+  "base": "INR",
+  "rates": {
+    "USD": 0.012,
+    "EUR": 0.011,
+    "GBP": 0.0095,
+    "JPY": 1.78,
+    "AED": 0.044,
+    "SGD": 0.016
+  },
+  "note": "Mock rates — coming soon feature"
+}

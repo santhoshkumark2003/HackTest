@@ -1,0 +1,14 @@
+{
+  "modes": [
+    { "id": "bike", "label": "Bike", "icon": "🏍️", "fuelEfficiency": 40 },
+    { "id": "car", "label": "Car", "icon": "🚗", "fuelEfficiency": 15 },
+    { "id": "bus", "label": "Bus", "icon": "🚌", "fuelEfficiency": null },
+    { "id": "train", "label": "Train", "icon": "🚂", "fuelEfficiency": null },
+    { "id": "flight", "label": "Flight", "icon": "✈️", "fuelEfficiency": null }
+  ],
+  "fuelPricePerLitre": 102,
+  "emergencyContacts": [
+    { "name": "Mom", "phone": "+91 98765 00001" },
+    { "name": "Best Friend", "phone": "+91 98765 00002" }
+  ]
+}
